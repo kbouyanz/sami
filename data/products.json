@@ -1,0 +1,10 @@
+[
+  { "id": 1, "name": "NOVA H7 Headset", "category": "Casques", "price": 129, "icon": "🎧", "tag": "Bestseller", "bg": "#d8d0f1", "thumb": "#ddd5f3", "stock": 12 },
+  { "id": 2, "name": "NOVA K75", "category": "Claviers", "price": 99, "icon": "⌨️", "tag": "Nouveau", "bg": "#dce6dc", "thumb": "#dde9de", "stock": 18 },
+  { "id": 3, "name": "NOVA Pulse", "category": "Souris", "price": 69, "icon": "🖱️", "tag": "Élu pro", "bg": "#ead8ca", "thumb": "#eadccf", "stock": 24 },
+  { "id": 4, "name": "NOVA Grip Controller", "category": "Accessoires", "price": 79, "icon": "🎮", "tag": "Exclusif", "bg": "#cfdce8", "thumb": "#d5e1ea", "stock": 9 },
+  { "id": 5, "name": "NOVA Stream Mic", "category": "Accessoires", "price": 89, "icon": "🎙️", "tag": "Créateur", "bg": "#e8d5df", "thumb": "#eadce4", "stock": 15 },
+  { "id": 6, "name": "NOVA Tactile", "category": "Claviers", "price": 119, "icon": "⌨️", "tag": "Compact", "bg": "#d7d4c8", "thumb": "#dedbd1", "stock": 11 },
+  { "id": 7, "name": "NOVA Aero", "category": "Casques", "price": 149, "icon": "🎧", "tag": "Sans fil", "bg": "#cfd2ec", "thumb": "#d5d7ef", "stock": 7 },
+  { "id": 8, "name": "NOVA Core", "category": "Souris", "price": 59, "icon": "🖱️", "tag": "Lightweight", "bg": "#e3d4c8", "thumb": "#e9dccf", "stock": 20 }
+]

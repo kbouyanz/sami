@@ -1,0 +1,12 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Lancer NOVA",
+      "type": "shell",
+      "command": "& 'C:\\Program Files\\nodejs\\node.exe' server.js",
+      "isBackground": true,
+      "problemMatcher": []
+    }
+  ]
+}

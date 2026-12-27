@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#17151d">
+  <title>NOVA — Boutique gaming</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header">
+    <a class="brand" href="#" aria-label="Accueil NOVA">
+      <span class="brand-mark">N</span>
+      <span>NOVA</span>
+    </a>
+    <nav class="nav" aria-label="Navigation principale">
+      <a class="active" href="#shop">Boutique</a>
+      <a href="#categories">Catégories</a>
+      <a href="#promotion">Nouveautés</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-btn" id="searchToggle" aria-label="Rechercher">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6"></circle><path d="m16 16 4 4"></path></svg>
+      </button>
+      <button class="icon-btn cart-btn" id="cartToggle" aria-label="Ouvrir le panier">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2l2.4 11.2a2 2 0 0 0 2 1.6h7.8a2 2 0 0 0 2-1.6L21 7H7"></path><circle cx="10" cy="20" r="1"></circle><circle cx="18" cy="20" r="1"></circle></svg>
+        <span class="cart-count" id="cartCount">0</span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="promotion">
+      <div class="hero-copy">
+        <span class="eyebrow"><i></i> Nouvelle collection</span>
+        <h1>Équipez votre<br><em>univers.</em></h1>
+        <p>Des objets sélectionnés pour les joueurs exigeants. Jouez, portez, collectionnez.</p>
+        <a class="primary-btn" href="#shop">Découvrir la collection <span>→</span></a>
+      </div>
+      <div class="hero-art" aria-label="Casque gaming violet">
+        <div class="orb orb-one"></div>
+        <div class="orb orb-two"></div>
+        <div class="headset">
+          <div class="headband"></div>
+          <div class="ear ear-left"></div>
+          <div class="ear ear-right"></div>
+          <div class="mic"></div>
+        </div>
+        <div class="product-badge">
+          <span>Top vente</span>
+          <strong>NOVA H7</strong>
+        </div>
+      </div>
+    </section>
+
+    <section class="categories" id="categories" aria-label="Catégories">
+      <button class="category active" data-category="Tous"><span>✦</span><strong>Tous</strong></button>
+      <button class="category" data-category="Casques"><span>🎧</span><strong>Casques</strong></button>
+      <button class="category" data-category="Claviers"><span>⌨️</span><strong>Claviers</strong></button>
+      <button class="category" data-category="Souris"><span>♟</span><strong>Souris</strong></button>
+      <button class="category" data-category="Accessoires"><span>🎮</span><strong>Accessoires</strong></button>
+    </section>
+
+    <section class="shop" id="shop">
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow"><i></i> Sélection NOVA</span>
+          <h2>Nos essentiels</h2>
+        </div>
+        <div class="search-wrap" id="searchWrap">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6"></circle><path d="m16 16 4 4"></path></svg>
+          <input id="searchInput" type="search" placeholder="Rechercher un produit" aria-label="Rechercher un produit">
+        </div>
+      </div>
+      <div class="product-grid" id="productGrid"></div>
+      <p class="empty-state" id="emptyState" hidden>Aucun produit ne correspond à votre recherche.</p>
+    </section>
+  </main>
+
+  <div class="overlay" id="overlay"></div>
+  <aside class="cart-panel" id="cartPanel" aria-label="Panier" aria-hidden="true">
+    <div class="cart-header">
+      <div><span class="eyebrow"><i></i> Votre commande</span><h2>Panier</h2></div>
+      <button class="icon-btn close-btn" id="cartClose" aria-label="Fermer le panier">×</button>
+    </div>
+    <div class="cart-items" id="cartItems"></div>
+    <div class="cart-footer">
+      <div class="cart-total"><span>Total</span><strong id="cartTotal">0,00 €</strong></div>
+      <button class="checkout-btn" id="checkoutBtn">Passer au paiement</button>
+    </div>
+  </aside>
+
+  <div class="toast" id="toast" role="status">Ajouté au panier</div>
+  <script src="script.js"></script>
+</body>
+</html>
