@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # NOVA — Boutique gaming
 
 Boutique complète en HTML, CSS, JavaScript et Node.js sans dépendances externes.
@@ -35,8 +34,13 @@ Toutes les routes panier utilisent l'en-tête `X-Session-Id`.
 ## Déploiement gratuit
 
 Node.js peut être déployé gratuitement sur Render. Définir la commande de build comme vide ou `npm install`, puis la commande de démarrage `npm start`. Le port est fourni automatiquement via la variable `PORT`.
-=======
-# NOVA
 
-Boutique gaming avec catalogue, panier et backend Node.js.
->>>>>>> bf56faf85a826e64e9f0052931a55d4ba470df99
+## Site déployé
+
+- URL publique : https://nova-boutique-tqw4.onrender.com
+- Dépôt GitHub : https://github.com/kbouyanz/sami
+- Backend testé : `/api/health`
+- Catalogue testé : 8 produits
+- Panier testé : ajout et calcul du total
+
+Le service Render gratuit peut redémarrer après une période d'inactivité et les fichiers JSON peuvent être réinitialisés lors d'un redémarrage. Pour conserver durablement les produits, commandes et stocks, connecter une base PostgreSQL.
